@@ -1,2 +1,3 @@
-Welcome to the Python wiki!
-T
+As I start my project with Chipy. I realize the more In work with the team the less I know. There is a whole world out there that I know only the tip of the iceberg. I'm working very hard to get my data migration done. So I can start on the web component of my project. I'm about 75% done with the conversion and looking forward to create a website to showcase the data.  
+
+I need to go through the tutorial and work through it section by section. I'm super excited and ready to rock in out next week! The joinery has just started but I realize it will be a sprint to the end. 
